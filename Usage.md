@@ -19,5 +19,4 @@ where
 
 no matter how, the best way to explain something is by examples of course
 So we have a file called test.xml
-it contains:
-![](/home/bond/Pictures/test_xml_file.png)
+it contains:![]( file:///home/bond/Pictures/test_xml_file.png)
