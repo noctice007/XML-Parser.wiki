@@ -1,5 +1,7 @@
 ### Dealing with Sub-Parents
 what if the your xml has a sub-parent within one of its parent like
+***
+
 ![](https://github.com/bond0O7/XML-Parser/blob/master/examples%20images/subs.png)
 
 then you should use **setSubParent(const string& parent)** method in **XMLParser**
@@ -10,13 +12,24 @@ and if the current sub-parent also has a sub-parent you, then you'll type:
 
 ![](https://github.com/bond0O7/XML-Parser/blob/master/examples%20images/code_sub-parent.png)
 
+***
+
 and so on
-**Note1: ** all the applicable rules in the parents tag can be applied with sub-parent as shown 
-**Note2: ** you must consider the resolution scope like the example bellow:
+***
+
+**Note1:** all the applicable rules in the parents tag can be applied with sub-parent as shown 
+***
+
+**Note2:** you must consider the resolution scope like the example bellow:
+***
+
 
 **xp.setParent("parent");**
+
 **cout << xp.getString("city");** // that's alright
 
 //but
+
 **xp.setSubParent("live");**
+
 **cout << xp.getString("name");** //error, cannot see 'name' tag
