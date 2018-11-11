@@ -12,7 +12,7 @@ the class is **XMLParser** that is found in **XML** namespace
 the XMLParser's user is prompted to use only one constructor and it's 
 **XMLParser(const string& parent, const string& fileName, bool support_attrib=false)**
 where
-**parent: ** the parent tag you want to parse
+ **parent: ** the parent tag you want to parse
 **fileName: ** the xml file name(doesn't matter the extension) what is important is the content from my point of view
 **support_attrib: ** to specify whether the parent tag support attributes or not
 **support_attrib** is set to **false** by default
