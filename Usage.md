@@ -19,4 +19,5 @@ where
 
 no matter how, the best way to explain something is by examples of course
 So we have a file called test.xml
-it contains:![]( file:///home/bond/Pictures/test_xml_file.png)
+it contains:
+![](https://github.com/bond0O7/XML-Parser/blob/master/examples%20images/test_xml_file.png)
