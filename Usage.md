@@ -6,7 +6,7 @@ you simply include xmlparser.hpp on to use the library
 **# Note:**
 The whole library is within **XML** namespace
 
-you can only use one class to perform the parsing
+you can only use one class to perform the parsing,
 the class is **XMLParser** that is found in **XML** namespace
 
 the XMLParser's user is prompted to use only one constructor and it's 
