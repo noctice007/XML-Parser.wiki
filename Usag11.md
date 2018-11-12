@@ -3,6 +3,7 @@ so let's move on
 
 second:
 you simply include xmlparser.hpp on to use the library
+
 **# Note:**
 The whole library is within **XML** namespace
 
