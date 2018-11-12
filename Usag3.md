@@ -1,5 +1,5 @@
 ### Dealing with Sub-Parents
-what if the your xml has a sub-parent within one of its parent like
+what if the your xml has a sub-parent within one of its parents like
 ***
 
 ![](https://github.com/bond0O7/XML-Parser/blob/master/examples%20images/subs.png)
