@@ -11,14 +11,16 @@ and when we want to get the data from it we use **subParent()** which returns a 
 and if the current sub-parent also has a sub-parent you then have to type:
 **xp.subParent()->setSubParent(const string& parent)**
 
+and so on
+
+
+
 ![](https://github.com/bond0O7/XML-Parser/blob/master/examples%20images/code_sub-parent.png)
 
+
 ***
 
-and so on
-***
-
-**Note1:** all the applicable rules in the parents tag can be applied with sub-parent as shown 
+**Note1:** all the applicable rules in the parents tag can be applied withing sub-parent as shown 
 ***
 
 **Note2:** you must consider the resolution scope like the example bellow:
