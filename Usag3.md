@@ -6,8 +6,9 @@ what if the your xml has a sub-parent within one of its parents like
 
 then you should use **setSubParent(const string& parent)** method in **XMLParser**
 in our case we use **xp.setSubParent("live")**
-and when we want to get the data from it we use **subParent()** which returns a pointer to current sub-parent
-and if the current sub-parent also has a sub-parent you, then you'll type:
+and when we want to get the data from it we use **subParent()** which returns a pointer to the current sub-parent
+
+and if the current sub-parent also has a sub-parent you then have to type:
 **xp.subParent()->setSubParent(const string& parent)**
 
 ![](https://github.com/bond0O7/XML-Parser/blob/master/examples%20images/code_sub-parent.png)
