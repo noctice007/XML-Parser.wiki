@@ -1,3 +1,5 @@
+### Common Methods
+
 the available methods are:
 
 ***
