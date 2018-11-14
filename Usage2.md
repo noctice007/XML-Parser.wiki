@@ -13,6 +13,7 @@ for extracting information:
 **long getLong(const string& tag)**
 
 **double getDouble(const string& tag)**
+
 **float getFloat(const string& tag)**
 
 **bool getBool(const string& tag)**
