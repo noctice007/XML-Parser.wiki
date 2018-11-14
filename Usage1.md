@@ -1,8 +1,8 @@
-First of all to use the library you must and always copy-paste the folder XML_Parser to your project(where you put it depends on your project of course)
+First of all to use the library you must copy-paste the folder XML_Parser to your project(where you put it depends on your project of course)
 so let's move on
 
 second:
-you simply include xmlparser.hpp on to use the library
+you simply include xmlparser.hpp to use the library
 
 **# Note:**
 The whole library is within **XML** namespace
