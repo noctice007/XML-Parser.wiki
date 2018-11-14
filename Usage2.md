@@ -22,7 +22,7 @@ for extracting information:
 
 where:
 
-**tag:** the name of the tag that has information
+**tag:** the name of the tag that has information.
 
 ***
 
@@ -35,9 +35,9 @@ for configuration:
 ***
 
 
-**parent:** the name of the new parent
+**parent:** the name of the new parent.
 
-for iteration through the parent with the same name:
+For iteration through the parent with the same name:
 
 **bool next():** to the next parent
 
