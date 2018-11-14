@@ -1,4 +1,4 @@
-First of all to use the library you must copy-paste the folder XML_Parser to your project(where you put it depends on your project of course)
+First of all to use the library you must copy-paste the folder **XML_Parser** to your project(where you put it depends on your project of course)
 so let's move on
 
 second:
