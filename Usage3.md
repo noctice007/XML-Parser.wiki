@@ -3,7 +3,7 @@
 ***
 you only use this method:
 
-**XMLParser*** subParent(const string& sub_parent_name)**
+**XMLParser*** **subParent(const string& sub_parent_name)**
 
 it returns a pointer to the current sub-parent
 
